@@ -1,7 +1,7 @@
 name: loggerai_flutter
 description: "LoggerAI for Flutter: crashes and errors grouped with their stack, screens, network calls and a report sheet, linked to your server's requests."
 version: 0.1.6
-homepage: https://loggerai.uk
+homepage: https://loggerai.dev
 repository: https://github.com/ehisakhile/loggerai-flutter
 issue_tracker: https://github.com/ehisakhile/loggerai-flutter/issues
 topics: [monitoring, crash-reporting, observability, logging, apm]

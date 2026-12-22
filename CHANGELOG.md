@@ -1,3 +1,8 @@
+## Unreleased
+
+* The default endpoint is now `https://ingest.loggerai.dev/api/v1/ingest/batch`. The old
+  `loggerapp.ehigiator.com` address keeps working, so apps on older versions need no change.
+
 ## 0.1.6
 
 * My reports uses the app's colours: the selected tab and the "Resolved" status in the theme's primary colour,

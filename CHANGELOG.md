@@ -1,10 +1,7 @@
-## Unreleased
+## 0.1.6
 
 * The default endpoint is now `https://ingest.loggerai.dev/api/v1/ingest/batch`. The old
   `loggerapp.ehigiator.com` address keeps working, so apps on older versions need no change.
-
-## 0.1.6
-
 * My reports uses the app's colours: the selected tab and the "Resolved" status in the theme's primary colour,
   "Being looked at" outlined in it. It no longer relies on secondary/tertiary colours, which many apps leave at
   Flutter's defaults (a light blue or teal).

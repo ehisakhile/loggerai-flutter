@@ -2,6 +2,9 @@
 // and "Report a problem".
 //
 //   flutter run --dart-define=LOGGERAI_KEY=pk_live_...
+// Flutter 3.47+ deprecates this for package:material_ui, which older Flutter
+// versions (this SDK supports 3.22+) don't have. Keep it until 3.47 is the minimum.
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 import 'package:loggerai_flutter/loggerai_flutter.dart';
